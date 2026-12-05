@@ -5,6 +5,7 @@ if (!process.env.PAYMENTS_SECRET_KEY) {
 }
 
 const stripe = new Stripe(process.env.PAYMENTS_SECRET_KEY, {
+  // @ts-ignore stripe-node v12 types accept only '2022-11-15'; this keeps the API version pinned before the upgrade.
   apiVersion: '2022-08-01',
 });
 

@@ -42,7 +42,7 @@
     "react-hot-toast": "^2.6.0",
     "react-i18next": "^13.5.0",
     "slugify": "^1.6.9",
-    "stripe": "^10.17.0",
+    "stripe": "^12.0.0",
     "swr": "^1.3.0",
     "validator": "^13.15.0",
     "zod": "^4.4.3"
